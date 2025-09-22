@@ -25,3 +25,5 @@ Route::middleware('auth:sanctum')->group(function () {
     // Toggle like
     Route::post('/blogs/{blog}/like-toggle', [BlogController::class, 'toggleLike']);
 });
+
+// changed test comment
